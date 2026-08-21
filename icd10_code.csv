@@ -1,0 +1,117 @@
+icd_code,description
+S72.9,Fracture of femur unspecified
+S82.9,Fracture of lower leg unspecified
+S42.9,Fracture of shoulder and upper arm unspecified
+S52.9,Fracture of forearm unspecified
+S62.9,Fracture of wrist and hand unspecified
+S92.9,Fracture of foot unspecified
+V89.9,Motor vehicle accident with injury unspecified
+V49.9,Traffic accident injury unspecified
+T14.8,Injury unspecified body region multiple
+T07,Unspecified multiple injuries
+M79.1,Myalgia
+M25.50,Pain in joint unspecified
+M54.5,Low back pain
+M54.2,Cervicalgia neck pain
+M47.9,Spondylosis unspecified
+M25.511,Pain in right shoulder
+M25.512,Pain in left shoulder
+S13.4,Sprain of ligaments of cervical spine
+S39.012,Strain of muscle lower back
+R10.4,Abdominal pain unspecified
+R10.0,Acute abdomen
+R10.9,Unspecified abdominal pain
+K59.1,Diarrhea functional
+A09,Infectious gastroenteritis and colitis unspecified
+K52.9,Noninfective gastroenteritis and colitis unspecified
+R11.0,Nausea
+R11.10,Vomiting unspecified
+K30,Functional dyspepsia
+R19.7,Diarrhea unspecified
+J06.9,Acute upper respiratory infection unspecified
+J00,Acute nasopharyngitis common cold
+J02.9,Acute pharyngitis unspecified
+J20.9,Acute bronchitis unspecified
+J45.909,Unspecified asthma uncomplicated
+R05,Cough
+R06.02,Shortness of breath
+J18.9,Pneumonia unspecified organism
+R50.9,Fever unspecified
+A08.4,Viral intestinal infection unspecified
+B34.9,Viral infection unspecified
+A90,Dengue fever
+B55.9,Leishmaniasis unspecified
+A75.9,Typhus fever unspecified
+L03.90,Cellulitis unspecified
+L30.9,Dermatitis unspecified
+L50.9,Urticaria unspecified
+L98.9,Disorder of skin and subcutaneous tissue unspecified
+L81.4,Other melanin hyperpigmentation
+L81.0,Postinflammatory hyperpigmentation
+L20.9,Atopic dermatitis unspecified
+B86,Scabies
+L29.9,Pruritus unspecified
+E11.9,Type 2 diabetes mellitus without complications
+E11.621,Type 2 diabetes mellitus with foot ulcer
+E11.40,Type 2 diabetes mellitus with neurological complications
+E11.65,Type 2 diabetes mellitus with hyperglycemia
+E10.9,Type 1 diabetes mellitus without complications
+I10,Essential hypertension
+I50.9,Heart failure unspecified
+I25.10,Coronary artery disease unspecified
+I63.9,Cerebral infarction unspecified stroke
+R42,Dizziness and giddiness
+G43.909,Migraine unspecified
+R51,Headache
+G44.1,Vascular headache not elsewhere classified
+N39.0,Urinary tract infection site not specified
+N20.0,Calculus of kidney kidney stone
+N18.9,Chronic kidney disease unspecified
+R31.9,Hematuria unspecified
+N30.90,Cystitis unspecified without hematuria
+H66.90,Otitis media unspecified
+H61.20,Impacted cerumen unspecified ear
+H10.9,Conjunctivitis unspecified
+H52.4,Presbyopia
+Z00.00,General medical examination without abnormal findings
+Z71.3,Dietary counseling and surveillance
+F41.9,Anxiety disorder unspecified
+F32.9,Major depressive disorder single episode unspecified
+G47.00,Insomnia unspecified
+R53.83,Fatigue
+M79.3,Panniculitis unspecified
+M25.9,Joint disorder unspecified
+M62.830,Muscle spasm of back
+M17.9,Osteoarthritis of knee unspecified
+M16.9,Osteoarthritis of hip unspecified
+S93.4,Sprain of ankle
+S93.40,Sprain of ankle unspecified
+S83.6,Sprain of knee unspecified
+T78.40,Allergy unspecified
+T78.2,Anaphylactic shock unspecified
+L27.0,Generalized skin eruption due to drugs
+icd_code,description
+S72.9,Patient has a fracture of the femur bone unspecified location following trauma or injury
+V89.9,Patient was involved in a motor vehicle traffic accident resulting in unspecified injury
+M54.5,Patient reports chronic or acute low back pain without radiation to the legs
+M47.9,Patient diagnosed with spondylosis degenerative changes of the spine unspecified location
+R10.4,Patient presents with abdominal pain of unspecified origin and location
+A09,Patient has infectious gastroenteritis and colitis causing diarrhea and abdominal cramping
+K52.9,Patient has noninfective gastroenteritis and colitis with loose stools
+J06.9,Patient presents with acute upper respiratory infection including nasal congestion sore throat and cough
+J20.9,Patient diagnosed with acute bronchitis unspecified causing cough and chest congestion
+R50.9,Patient presents with fever of unspecified origin
+L03.90,Patient has cellulitis a bacterial skin infection causing redness swelling and warmth unspecified site
+L98.9,Patient has an unspecified disorder of the skin and subcutaneous tissue
+L81.4,Patient presents with hyperpigmentation dark patches of skin due to excess melanin
+E11.9,Patient diagnosed with type 2 diabetes mellitus without complications
+E11.621,Patient has type 2 diabetes mellitus complicated by a foot ulcer
+I10,Patient diagnosed with essential primary hypertension high blood pressure
+N39.0,Patient presents with a urinary tract infection site unspecified
+R42,Patient reports dizziness and giddiness lightheadedness
+G43.909,Patient diagnosed with migraine headache unspecified type
+S93.40,Patient has a sprain of the ankle ligaments unspecified severity
+M17.9,Patient diagnosed with osteoarthritis of the knee unspecified side degenerative joint pain
+M25.50,Patient reports pain in an unspecified joint
+L29.9,Patient presents with pruritus itching of the skin unspecified cause
+L50.9,Patient presents with urticaria hives an allergic skin reaction unspecified cause

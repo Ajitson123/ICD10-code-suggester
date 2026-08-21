@@ -1,0 +1,11 @@
+note,true_icd10,predicted_icd10_top1,correct_top1
+"c/o fever x 3 days, chills+, no rash",R50.9,B54,False
+"h/o loose motions since morning, 4-5 episodes, no blood",A09,R19.7,False
+"pt c/o headache since 2 days, mild, no vomiting no photophobia",R51.9,R11.10,False
+"b/l knee pain since 1 wk, worse on climbing stairs, no swelling",M25.569,M25.562,False
+"c/o burning micturition x2d, freq increased, no fever",N39.0,N39.0,True
+"cough with yellow sputum x5d, mild breathlessness on exertion",J20.9,R06.02,False
+"pt c/o giddiness on standing, no ho trauma, bp normal",R42,R42,True
+"itchy rash on both forearms x3d, no new soap/detergent use",L30.9,L29.9,False
+"lower back pain since 1wk after lifting weight, no radiation",M54.50,M54.50,True
+"c/o palpitations x1d, no cp, no sob, anxious appearing",R00.2,F41.9,False

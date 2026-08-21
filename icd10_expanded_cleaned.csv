@@ -1,0 +1,206 @@
+icd_code,description
+S72.001A,"Patient presents with a closed fracture of the right femoral neck following trauma, initial encounter"
+S72.002A,"Patient presents with a closed fracture of the left femoral neck following trauma, initial encounter"
+S82.001A,Patient has a closed fracture of the right patella following a fall or direct blow to the knee
+S82.002A,Patient has a closed fracture of the left patella following a fall or direct blow to the knee
+S42.001A,Patient presents with a closed fracture of the right clavicle following trauma to the shoulder
+S52.501A,Patient has a closed fracture of the distal end of the right radius following a fall on outstretched hand
+S62.001A,Patient presents with a closed fracture of the right navicular bone of the wrist
+S92.001A,Patient has a closed fracture of the right calcaneus following a fall from height
+S83.511A,Patient presents with a complete tear of the anterior cruciate ligament of the right knee
+S83.101A,Patient has an unspecified subluxation dislocation of the right knee joint
+S93.401A,Patient presents with an acute sprain of the right ankle ligaments following inversion injury
+S93.402A,Patient presents with an acute sprain of the left ankle ligaments following inversion injury
+M17.11,Patient diagnosed with unilateral primary osteoarthritis of the right knee causing chronic joint pain and stiffness
+M17.12,Patient diagnosed with unilateral primary osteoarthritis of the left knee causing chronic joint pain and stiffness
+M25.561,Patient presents with pain localized to the right knee joint without clear underlying diagnosis
+M25.562,Patient presents with pain localized to the left knee joint without clear underlying diagnosis
+M25.511,Patient reports chronic pain in the right shoulder joint on movement
+M25.512,Patient reports chronic pain in the left shoulder joint on movement
+M79.601,Patient presents with generalized pain in the right arm of unspecified cause
+M79.604,Patient presents with generalized pain in the right leg of unspecified cause
+M79.605,Patient presents with generalized pain in the left leg of unspecified cause
+M54.50,"Patient reports chronic low back pain without radiation, unspecified cause"
+M54.16,Patient presents with radiculopathy causing shooting pain in the lumbar spine region
+M62.830,Patient presents with muscle spasm localized to the back region causing pain and stiffness
+M25.9,Patient reports a joint disorder of unspecified type and location
+M79.1,Patient presents with diffuse muscle pain myalgia without clear localized cause
+V89.2XXA,"Patient was involved in a motor vehicle traffic accident of unspecified type resulting in injury, initial encounter"
+V49.9XXA,"Patient sustained a traffic accident injury of unspecified nature, initial encounter"
+V29.9XXA,"Patient was a motorcyclist injured in an unspecified traffic accident, initial encounter"
+T14.90XA,"Patient presents with an injury of unspecified body region and unspecified nature, initial encounter"
+T07.XXXA,"Patient presents with multiple unspecified injuries following trauma, initial encounter"
+S00.83XA,Patient presents with a contusion of an unspecified part of the head following blunt trauma
+S06.0X0A,Patient presents with a concussion without loss of consciousness following head trauma
+S06.0X1A,Patient presents with a concussion with brief loss of consciousness following head trauma
+S01.81XA,Patient presents with a laceration without foreign body to other part of the head
+R10.11,Patient presents with right upper quadrant abdominal pain of unspecified cause
+R10.13,Patient presents with epigastric abdominal pain of unspecified cause
+R10.31,Patient presents with right lower quadrant abdominal pain of unspecified cause
+R10.32,Patient presents with left lower quadrant abdominal pain of unspecified cause
+R10.84,Patient presents with generalized abdominal tenderness on examination
+K52.9,Patient diagnosed with noninfective gastroenteritis and colitis presenting with loose stools and cramping
+A09,"Patient diagnosed with infectious gastroenteritis and colitis causing diarrhea, vomiting, and abdominal cramping"
+K59.00,Patient presents with constipation of unspecified type
+K30,Patient presents with functional dyspepsia including bloating and post-meal discomfort
+K21.9,Patient diagnosed with gastro-esophageal reflux disease without esophagitis
+K27.9,"Patient presents with a peptic ulcer of unspecified site, without hemorrhage or perforation"
+K80.20,"Patient diagnosed with calculus of the gallbladder without cholecystitis, unspecified"
+K35.80,Patient presents with acute appendicitis of unspecified type requiring further evaluation
+R11.10,Patient presents with vomiting of unspecified cause without other symptoms
+R11.0,Patient presents with nausea without vomiting
+R19.7,"Patient presents with diarrhea of unspecified origin, watery and frequent"
+J00,Patient presents with acute nasopharyngitis common cold including runny nose and mild sore throat
+J02.9,Patient presents with acute pharyngitis causing throat pain and difficulty swallowing
+J03.90,Patient diagnosed with acute tonsillitis of unspecified type without complication
+J06.9,"Patient presents with acute upper respiratory infection including nasal congestion, sore throat, and mild cough"
+J20.9,Patient diagnosed with acute bronchitis of unspecified organism causing productive cough and chest discomfort
+J18.9,"Patient diagnosed with pneumonia of unspecified organism, presenting with fever, cough, and breathlessness"
+J45.909,"Patient diagnosed with asthma unspecified, uncomplicated, presenting with wheeze and shortness of breath"
+J44.1,Patient diagnosed with chronic obstructive pulmonary disease with acute exacerbation
+R05.9,Patient presents with a persistent cough of unspecified type
+R06.02,Patient presents with shortness of breath on exertion of unspecified cause
+R06.00,Patient presents with dyspnea difficulty breathing of unspecified cause
+R07.9,Patient presents with chest pain of unspecified origin
+R50.9,Patient presents with fever of unspecified origin without other localizing symptoms
+A90,"Patient presents with dengue fever including high fever, headache, and body aches following mosquito exposure"
+A91,Patient diagnosed with dengue hemorrhagic fever presenting with bleeding tendency and low platelet count
+B54,Patient presents with malaria of unspecified type including cyclical fever and chills
+A01.00,Patient diagnosed with typhoid fever presenting with sustained high fever and abdominal discomfort
+B34.9,Patient presents with a viral infection of unspecified site causing fever and malaise
+A08.4,Patient presents with a viral intestinal infection of unspecified type causing diarrhea
+U07.1,"Patient diagnosed with COVID-19 confirmed by laboratory testing presenting with fever, cough, and fatigue"
+B86,Patient presents with scabies causing intense itching and burrow marks on the skin
+L03.90,"Patient presents with cellulitis of unspecified site causing redness, warmth, and swelling of the skin"
+L03.116,Patient presents with cellulitis of the right lower limb causing localized redness and swelling
+L03.115,Patient presents with cellulitis of the left lower limb causing localized redness and swelling
+L98.9,Patient presents with a disorder of the skin and subcutaneous tissue of unspecified type
+L81.4,Patient presents with hyperpigmentation dark discoloration of the skin due to excess melanin deposition
+L81.0,Patient presents with postinflammatory hyperpigmentation following a prior skin injury or inflammation
+L30.9,Patient presents with dermatitis of unspecified type causing skin redness and irritation
+L20.9,Patient diagnosed with atopic dermatitis eczema causing chronic itchy dry skin
+L50.9,Patient presents with urticaria hives an allergic skin reaction causing raised itchy welts
+L29.9,Patient presents with pruritus generalized itching of the skin without visible rash
+L27.0,Patient presents with a generalized skin eruption believed to be due to an oral medication
+L08.9,Patient presents with a local infection of the skin and subcutaneous tissue of unspecified type
+B02.9,Patient presents with herpes zoster shingles causing painful vesicular rash along a nerve distribution
+E11.9,"Patient diagnosed with type 2 diabetes mellitus without complications, on routine follow-up"
+E11.65,Patient diagnosed with type 2 diabetes mellitus with hyperglycemia noted on blood glucose testing
+E11.621,Patient diagnosed with type 2 diabetes mellitus complicated by a chronic foot ulcer
+E11.40,Patient diagnosed with type 2 diabetes mellitus with diabetic neuropathy causing numbness and tingling in the feet
+E11.22,Patient diagnosed with type 2 diabetes mellitus with diabetic chronic kidney disease
+E10.9,Patient diagnosed with type 1 diabetes mellitus without complications
+E86.0,Patient presents with dehydration due to fluid loss requiring rehydration
+E66.9,Patient presents with obesity of unspecified cause
+E03.9,Patient diagnosed with hypothyroidism of unspecified cause presenting with fatigue and weight gain
+E05.90,Patient diagnosed with hyperthyroidism of unspecified cause presenting with weight loss and palpitations
+I10,Patient diagnosed with essential primary hypertension noted on routine blood pressure measurement
+I11.9,Patient diagnosed with hypertensive heart disease without heart failure
+I50.9,Patient diagnosed with heart failure of unspecified type presenting with breathlessness and leg swelling
+I25.10,Patient diagnosed with atherosclerotic coronary artery disease without angina
+I20.9,Patient presents with angina pectoris chest pain of unspecified type suggestive of cardiac origin
+I21.9,Patient presents with symptoms concerning for acute myocardial infarction heart attack of unspecified type
+I48.91,Patient diagnosed with atrial fibrillation of unspecified type presenting with palpitations
+I63.9,Patient presents with symptoms of cerebral infarction stroke of unspecified type
+I64,"Patient presents with a stroke of unspecified type, not specified as hemorrhage or infarction"
+I73.9,Patient diagnosed with peripheral vascular disease of unspecified type causing leg pain on walking
+R42,Patient presents with dizziness and giddiness of unspecified cause
+G43.909,Patient diagnosed with migraine headache of unspecified type without status migrainosus
+R51,Patient presents with a headache of unspecified type and location
+G44.1,Patient presents with a vascular type headache not otherwise classified
+G45.9,Patient presents with a transient cerebral ischemic attack of unspecified type
+R55,Patient presents with syncope and collapse of unspecified cause
+N39.0,Patient presents with a urinary tract infection of unspecified site causing burning micturition
+N20.0,Patient diagnosed with a calculus of the kidney kidney stone causing flank pain
+N20.1,Patient diagnosed with a calculus of the ureter causing colicky flank pain
+N18.9,Patient diagnosed with chronic kidney disease of unspecified stage
+N17.9,Patient presents with acute kidney injury of unspecified cause
+R31.9,Patient presents with hematuria blood in the urine of unspecified cause
+N30.90,Patient diagnosed with cystitis bladder infection of unspecified type without hematuria
+N40.1,Patient diagnosed with benign prostatic hyperplasia with lower urinary tract symptoms
+H66.90,Patient diagnosed with otitis media middle ear infection of unspecified type
+H61.20,Patient presents with impacted cerumen earwax in an unspecified ear
+H92.09,Patient presents with otalgia ear pain of unspecified cause
+H10.9,Patient diagnosed with conjunctivitis of unspecified type causing redness and discharge from the eye
+H52.4,Patient presents with presbyopia age-related difficulty with near vision
+H57.10,Patient presents with ocular pain of unspecified cause
+J34.89,Patient presents with nasal congestion and other specified disorders of the nose
+J01.90,Patient presents with acute sinusitis of unspecified type causing facial pain and nasal congestion
+F41.9,Patient presents with symptoms of anxiety disorder of unspecified type
+F32.9,Patient presents with symptoms of a major depressive disorder single episode unspecified severity
+G47.00,Patient presents with insomnia difficulty sleeping of unspecified type
+R53.83,Patient presents with generalized fatigue of unspecified cause
+F43.10,Patient presents with symptoms consistent with post-traumatic stress disorder unspecified
+Z00.00,Patient presents for a general medical examination without abnormal findings noted
+Z71.3,Patient receives dietary counseling and nutritional surveillance
+Z23,Patient presents for administration of a prophylactic vaccination or immunization
+T78.40XA,"Patient presents with an allergic reaction of unspecified cause, initial encounter"
+T78.2XXA,"Patient presents with anaphylactic shock of unspecified cause, initial encounter"
+T63.001A,"Patient presents following a snake bite with toxic effect, initial encounter"
+T63.441A,"Patient presents following a scorpion sting with toxic effect, initial encounter"
+W54.0XXA,"Patient presents following a dog bite, initial encounter"
+S61.409A,Patient presents with an unspecified open wound of the right hand without damage to nails
+S81.801A,Patient presents with an unspecified open wound of the right lower leg
+T81.30XA,"Patient presents with disruption of a surgical wound, unspecified, initial encounter"
+Z48.00,Patient presents for a routine postoperative wound dressing change
+O80,Patient underwent a spontaneous vaginal delivery without complication
+O26.90,Patient presents with a pregnancy-related condition of unspecified type
+Z34.90,Patient presents for routine supervision of a normal pregnancy of unspecified trimester
+N92.0,Patient presents with excessive and frequent menstruation regular cycle
+N94.6,Patient presents with dysmenorrhea painful menstruation of unspecified type
+P59.9,Newborn presents with neonatal jaundice of unspecified cause
+P07.30,Newborn presents with preterm birth of unspecified gestational age
+R56.9,Patient presents with an unspecified convulsion or seizure episode
+G40.909,"Patient diagnosed with epilepsy of unspecified type, not intractable"
+M79.3,Patient presents with panniculitis inflammation of subcutaneous fat tissue of unspecified type
+M79.7,Patient presents with symptoms suggestive of fibromyalgia widespread musculoskeletal pain
+M06.9,Patient diagnosed with rheumatoid arthritis of unspecified type
+M32.9,Patient diagnosed with systemic lupus erythematosus of unspecified type
+D64.9,Patient presents with anemia of unspecified type noted on blood testing
+D50.9,Patient diagnosed with iron deficiency anemia of unspecified cause
+D69.6,Patient presents with thrombocytopenia low platelet count of unspecified cause
+R73.09,Patient presents with abnormal blood glucose findings of unspecified type on screening
+E78.5,Patient presents with dyslipidemia abnormal cholesterol levels of unspecified type
+R79.89,Patient presents with other specified abnormal blood chemistry findings
+K76.0,Patient presents with fatty liver disease not elsewhere classified
+K74.60,Patient diagnosed with unspecified cirrhosis of the liver
+B15.9,Patient diagnosed with acute hepatitis A without hepatic coma
+B16.9,Patient diagnosed with acute hepatitis B without delta-agent and without hepatic coma
+K85.90,Patient presents with acute pancreatitis of unspecified type
+R63.4,Patient presents with abnormal weight loss of unspecified cause
+R63.5,Patient presents with abnormal weight gain of unspecified cause
+R60.0,Patient presents with localized edema swelling of unspecified cause
+R60.9,Patient presents with generalized edema swelling of unspecified cause
+I83.90,Patient presents with varicose veins of the lower extremity without complication
+I80.209,Patient diagnosed with deep vein thrombophlebitis of an unspecified lower extremity
+icd_code,description
+S72.9,Fracture of femur unspecified
+S82.9,Fracture of lower leg unspecified
+S42.9,Fracture of shoulder and upper arm unspecified
+S52.9,Fracture of forearm unspecified
+S62.9,Fracture of wrist and hand unspecified
+S92.9,Fracture of foot unspecified
+V89.9,Motor vehicle accident with injury unspecified
+V49.9,Traffic accident injury unspecified
+T14.8,Injury unspecified body region multiple
+T07,Unspecified multiple injuries
+M25.50,Pain in joint unspecified
+M54.5,Low back pain
+M54.2,Cervicalgia neck pain
+M47.9,Spondylosis unspecified
+S13.4,Sprain of ligaments of cervical spine
+S39.012,Strain of muscle lower back
+R10.4,Abdominal pain unspecified
+R10.0,Acute abdomen
+R10.9,Unspecified abdominal pain
+K59.1,Diarrhea functional
+R05,Cough
+B55.9,Leishmaniasis unspecified
+A75.9,Typhus fever unspecified
+M17.9,Osteoarthritis of knee unspecified
+M16.9,Osteoarthritis of hip unspecified
+S93.4,Sprain of ankle
+S93.40,Sprain of ankle unspecified
+S83.6,Sprain of knee unspecified
+T78.40,Allergy unspecified
+T78.2,Anaphylactic shock unspecified

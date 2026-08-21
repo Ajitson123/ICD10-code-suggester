@@ -1,0 +1,5 @@
+﻿*.pkl
+_pycache_/
+*.pyc
+IMDB  Dataset.csv
+tempCodeRunnerFile.py

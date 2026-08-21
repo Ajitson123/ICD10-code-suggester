@@ -1,0 +1,11 @@
+note,expanded,true_icd10,predicted_icd10_top1,correct_top1
+"complaint of fever since 3 days with chills, no rash","complaint of fever since 3 days with chills, no rash",R50.9,J06.9,False
+"history of loose motions since morning having 4-5 episodes, no blood","history of loose motions since morning having 4-5 episodes, no blood",A09,R19.7,False
+"patient  present with complaint of headache since 2 days, mild, no vomiting no photophobia","patient  present with complaint of headache since 2 days, mild, no vomiting no photophobia",R51.9,R11.0,False
+"left knee pain since 1 week,  pain worse on climbing stairs, no swelling","left knee pain since 1 week,  pain worse on climbing stairs, no swelling",M25.569,M25.562,False
+"complaint of burning micturition since 2 days, freq increased of micturition, no fever","complaint of burning micturition since 2 days, frequency increased of micturition, no fever",N39.0,N39.0,True
+cough with yellow sputum since 5 days with mild breathlessness on exertion,cough with yellow sputum since 5 days with mild breathlessness on exertion,J20.9,R06.02,False
+"patient complaint of giddiness on standing, no head trauma, bp normal","patient complaint of giddiness on standing, no head trauma, blood pressure normal",R42,R42,True
+"itchy rash on both forearms since 3 days, no new soap/detergent use","itchy rash on both forearms since 3 days, no new soap/detergent use",L30.9,L20.9,False
+"lower back pain since 1wk after lifting weight, no radiation","lower back pain since 1wk after lifting weight, no radiation",M54.50,M54.50,True
+"complaint of palpitations since 1 day, no cp, no sob, anxious appearing","complaint of palpitations since 1 day, no chest pain, no shortness of breath, anxious appearing",R00.2,I20.9,False
