@@ -37,4 +37,4 @@ Manual ICD-10 coding is slow and error-prone. This project explores whether embe
 - Expand eval set beyond 10 notes for more stable accuracy estimates
 
 ## Author
-Built by [your name], a BHMS graduate transitioning into health data science, using real clinical judgment to construct the ground-truth evaluation set.
+Built by Dr.AJIT a BHMS graduate transitioning into health data science, using real clinical judgment to construct the ground-truth evaluation set.
