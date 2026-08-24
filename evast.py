@@ -4,9 +4,9 @@ import pickle
 from sentence_transformers import SentenceTransformer
 from expand_abbrev import expand_note
 
-model = SentenceTransformer('pritamdeka/S-PubMedBert-MS-MARCO')
+model = SentenceTransformer('cambridgeltl/SapBERT-from-PubMedBERT-fulltext')
 
-with open('icd10_embeddings_st.pkl', 'rb') as f:
+with open('icd10s_embeddings_st.pkl', 'rb') as f:
     icd10_v = pickle.load(f)
 eval_v = pd.read_csv('eval_notes.csv')
 
@@ -14,6 +14,12 @@ def cosine_similarity(vec1, vec2):
     vec1 = np.array(vec1).flatten()
     vec2 = np.array(vec2).flatten()
     return np.dot(vec1, vec2) / (np.linalg.norm(vec1) * np.linalg.norm(vec2))
+def normalize_code(code):
+    if '.' in code:
+        left, right = code.split('.')
+        right = right.rstrip('0')
+        code = left + '.' + right
+    return code
 
 top1_correct = 0
 top3_correct = 0
@@ -39,13 +45,19 @@ for index, row in eval_v.iterrows():
     top5 = sorted_sims[:5]
     top5_codes = [code for code, _ in top5]
 
-    is_top1 = top5_codes[0] == true_icd10
-    is_top3 = true_icd10 in top5_codes[:3]
-    is_top5 = true_icd10 in top5_codes
+    true_norm = normalize_code(true_icd10)
+    top5_norm = [normalize_code(code) for code in top5_codes]
 
-    if is_top1: top1_correct += 1
-    if is_top3: top3_correct += 1
-    if is_top5: top5_correct += 1
+    is_top1 = top5_norm[0] == true_norm
+    is_top3 = true_norm in top5_norm[:3]
+    is_top5 = true_norm in top5_norm
+
+    if is_top1:
+        top1_correct += 1
+    if is_top3:
+        top3_correct += 1
+    if is_top5:
+        top5_correct += 1
 
     results.append({
         'note': note, 'expanded': expanded_note, 'true_icd10': true_icd10,

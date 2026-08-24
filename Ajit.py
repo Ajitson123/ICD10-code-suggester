@@ -1,13 +1,3 @@
-import mysql.connector
-conn = mysql.connector.connect(
-    host='localhost',
-    user='root'
-)
-cursor = conn.cursor()
-cursor.execute('SELECT id, patient_id, note FROM notes')
-rows = cursor.fetchall()
-for row in rows:
-    print(row)
-
-cursor.close()
-conn.close()
+import numpy as np
+df = np.array(([100, 200, np.inf, 300], [400, 500,1, 600]))
+print(np.isinf(df))
